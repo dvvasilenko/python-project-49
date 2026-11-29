@@ -13,6 +13,9 @@ brain-calc:
 brain-gcd:
 	uv run brain-gcd
 
+brain-prime:
+	uv run brain-prime
+
 build:
 	uv build
 

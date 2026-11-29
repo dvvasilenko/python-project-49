@@ -14,6 +14,7 @@ brain-even = "brain_games.games.brain_only_even:play"
 brain-calc = "brain_games.games.brain_only_calc:play"
 brain-gcd = "brain_games.scripts.brain_gcd_play:play"
 brain-progression = "brain_games.scripts.brain_progression:play"
+brain-prime = "brain_games.scripts.brain_prime:play"
 
 [build-system]
 requires = ["hatchling"]
